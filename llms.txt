@@ -25,7 +25,7 @@ Languages: Italian (native), English (professional), Chinese (basic).
 
 - First-author publications on epimutation scores in ER-positive breast cancer (Cancers, 2023) and stochastic epimutations in exposed populations (Environmental Epigenetics, 2024).
 - SEMseeker: an R package for EWAS based on stochastic epimutation (DOI 10.5281/zenodo.5095416).
-- Seven peer-reviewed papers (two as first author) and a PhD thesis (University of Pavia, 2025).
+- Nine peer-reviewed papers (two as first author) and a PhD thesis (University of Pavia, 2025).
 
 ## Profiles
 
