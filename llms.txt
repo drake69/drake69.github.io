@@ -23,6 +23,7 @@ Languages: Italian (native), English (professional), Chinese (basic).
 - [Computational plan for a grant proposal](https://luigicorsaro.com/grant-computational-plan.html): the computational section of a life science proposal, with compute sizing, runtime and cost estimates, budget lines and data management plan.
 - [Slow bioinformatics analysis](https://luigicorsaro.com/slow-bioinformatics-analysis.html): review and rewrite of slow R and Python analysis code, with the runtime measured before and after.
 - [LLM pilot in healthcare](https://luigicorsaro.com/llm-pilot-healthcare.html): a pilot project with existing large language models in a healthcare setting, on one use case, under the client data rules, measured against a baseline.
+- [DNA methylation analysis](https://luigicorsaro.com/dna-methylation-analysis.html): methylation studies on Illumina arrays, WGBS, RRBS and Oxford Nanopore, from study design and proposal text to EWAS and stochastic epimutation analysis.
 
 ## Selected work
 
