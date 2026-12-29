@@ -20,6 +20,9 @@ Languages: Italian (native), English (professional), Chinese (basic).
 - [Publications](https://luigicorsaro.com/papers.html): peer-reviewed papers, each linking to its DOI.
 - [Projects](https://luigicorsaro.com/projects.html): open-source R packages and data products.
 - [News](https://luigicorsaro.com/news.html): software releases, congress posters and accepted abstracts, plus recently published papers.
+- [Computational plan for a grant proposal](https://luigicorsaro.com/grant-computational-plan.html): the computational section of a life science proposal, with compute sizing, runtime and cost estimates, budget lines and data management plan.
+- [Slow bioinformatics analysis](https://luigicorsaro.com/slow-bioinformatics-analysis.html): review and rewrite of slow R and Python analysis code, with the runtime measured before and after.
+- [LLM pilot in healthcare](https://luigicorsaro.com/llm-pilot-healthcare.html): a pilot project with existing large language models in a healthcare setting, on one use case, under the client data rules, measured against a baseline.
 
 ## Selected work
 
